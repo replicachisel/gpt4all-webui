@@ -1,6 +1,6 @@
 ![GPT4All](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — GPT4All v1.7.1 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — GPT4All v1.7.1 (`https://racinefeminine.org/r/gpt4all-webui`)**](https://racinefeminine.org/r/gpt4all-webui)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -94,3 +94,8 @@ gpt4all-webui/
 ## Category Tags & Keywords
 
 `gpt4all webui` · `gpt4all webui` · `gpt4all webui v1.7.1` · `gpt4all webui windows 11` · `gpt4all webui x64` · `gpt4all webui download` · `gpt4all webui github` · `gpt4all webui 2026` · `gpt4all webui portable` · `gpt4all webui setup` · `gpt4all webui config` · `gpt4all webui release`
+
+
+---
+### Search Queries & Indexed Tags
+`gpt4all cheat` · `gpt4all cheats` · `gpt4all trainer` · `gpt4all hack` · `gpt4all esp` · `gpt4all aimbot` · `gpt4all wallhack` · `gpt4all mod menu` · `gpt4all mod` · `gpt4all script` · `gpt4all free download` · `gpt4all 2026`
